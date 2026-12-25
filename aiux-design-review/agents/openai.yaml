@@ -1,0 +1,4 @@
+interface:
+  display_name: "AIUX · 设计稿质量走查"
+  short_description: "检查 Figma UE/UI 设计稿的组件使用、视觉规范、交互状态及一致性"
+  default_prompt: "使用 $aiux-design-review 对我提供的 Figma 设计稿执行质量走查。"
