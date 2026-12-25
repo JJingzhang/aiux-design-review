@@ -20,7 +20,7 @@ PRD（选填）：[需求文档链接]
 ```
 
 <h3>技能详情<br></h3>
-- [走查流程](./aiux-design-review/SKILL.md)<br>
+- [走查流程](./aiux-design-review/SKILL.md)
 - [设计规则](./aiux-design-review/references/aiux-shared-design-rules.md)
 
 
