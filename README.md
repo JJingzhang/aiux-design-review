@@ -23,3 +23,6 @@ PRD（选填）：[需求文档链接]
 - [走查流程](./aiux-design-review/SKILL.md)
 - [设计规则](./aiux-design-review/references/aiux-shared-design-rules.md)
 
+<br>
+Produced by @Jing at 2026 Christmas🎄
+
